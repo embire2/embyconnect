@@ -1,0 +1,6 @@
+> Diagnosing database configuration...
+DATABASE_CLIENT = sqlite
+- SQLite path: ./data/embyconnect.db
+- DB_DEBUG_VERBOSE enabled: true
+
+[diagnose:db] All checks passed.

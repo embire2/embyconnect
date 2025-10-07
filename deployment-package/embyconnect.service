@@ -1,0 +1,18 @@
+[Unit]
+Description=EmbyConnect - Emby Server Content Bridge
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+WorkingDirectory=/opt/embyconnect
+ExecStart=/usr/bin/node /opt/embyconnect/dist/index.js
+Restart=on-failure
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=embyconnect
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=multi-user.target

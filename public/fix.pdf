@@ -1,0 +1,97 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1484 >>
+stream
+BT
+/F1 12 Tf
+14 TL
+48 744 Td
+(EmbyConnect Lint Remediation Playbook) Tj
+T*
+() Tj
+T*
+(Phase 0 – Preparation) Tj
+T*
+(1\) Snapshot lint + diff and branch off.) Tj
+T*
+(2\) Update AGENTS.md and share plan.) Tj
+T*
+() Tj
+T*
+(Phase 1 – Client Cleanups) Tj
+T*
+(• Finish EnhancedContentPageFixed typing and drive logic.) Tj
+T*
+(• Trim HierarchicalContentPage unused metadata.) Tj
+T*
+(• Finalize LiveSearchWithLibraries DTO usage.) Tj
+T*
+(• Standardize Login/Settings/MissingEpisodeFinder/RcloneMonitor errors.) Tj
+T*
+() Tj
+T*
+(Phase 2 – Server Entry Hygiene) Tj
+T*
+(• Replace Azure require with await import in src/index.ts.) Tj
+T*
+(• Move shutdown handling into reusable helper.) Tj
+T*
+() Tj
+T*
+(Phase 3 – API Router Refactor) Tj
+T*
+(1\) Split routes into modules \(auth, content, downloads, sync, proxy, azure\).) Tj
+T*
+(2\) Define request/response DTOs in src/routes/types.ts.) Tj
+T*
+(3\) Introduce dependency container for shared services.) Tj
+T*
+(4\) Migrate modules iteratively \(auth/content then downloads/sync then proxy/azure\).) Tj
+T*
+(5\) Eliminate remaining require/any usages.) Tj
+T*
+() Tj
+T*
+(Phase 4 – Final Lint & Evidence) Tj
+T*
+(• Run npm run lint \(expect zero warnings\).) Tj
+T*
+(• Archive lint log under docs/postgres-migration/evidence/phase3/.) Tj
+T*
+(• Commit with chore lint remediation message and open PR.) Tj
+T*
+() Tj
+T*
+(Contingency) Tj
+T*
+(If router refactor slips, add temporary ESLint override but remove within 2 sprints.) Tj
+T*
+ET
+
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001777 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1847
+%%EOF
